@@ -1,0 +1,200 @@
+[
+ {
+  "name": "awesome-gamedev-agent-skills",
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "stars": "~19.8k (2027-01-01)",
+  "license": "Apache-2.0",
+  "dept": "games",
+  "role": "82-83 gamedev skills + router, 12 engines",
+  "caveat": "reel said 77; count grew; read skills before install"
+ },
+ {
+  "name": "Jolt Physics",
+  "repo": "jrouwe/JoltPhysics",
+  "stars": "verified live",
+  "license": "MIT",
+  "dept": "games",
+  "role": "AAA physics (Horizon/Death Stranding class)",
+  "caveat": "C++ engine component, not browser drop-in"
+ },
+ {
+  "name": "Terrain3D",
+  "repo": "TokisanGames/Terrain3D",
+  "stars": "verified live",
+  "license": "MIT",
+  "dept": "games",
+  "role": "Godot terrain to 65.5km",
+  "caveat": "Godot only"
+ },
+ {
+  "name": "Effekseer",
+  "repo": "effekseer/Effekseer",
+  "stars": "verified live",
+  "license": "MIT",
+  "dept": "games/design",
+  "role": "particle VFX",
+  "caveat": "runtime integration per engine"
+ },
+ {
+  "name": "Voxel Tools",
+  "repo": "Zylann/godot_voxel",
+  "stars": "verified live",
+  "license": "MIT",
+  "dept": "games",
+  "role": "Godot voxel terrain",
+  "caveat": "Godot only"
+ },
+ {
+  "name": "Recast Navigation",
+  "repo": "recastnavigation/recastnavigation",
+  "stars": "verified live",
+  "license": "Zlib",
+  "dept": "games",
+  "role": "navmesh + crowds",
+  "caveat": "C++"
+ },
+ {
+  "name": "meshoptimizer",
+  "repo": "zeux/meshoptimizer",
+  "stars": "verified live",
+  "license": "MIT",
+  "dept": "games",
+  "role": "mesh optimization (unnamed-5 equivalent, our pick)",
+  "caveat": "not named in reel"
+ },
+ {
+  "name": "FastNoise2",
+  "repo": "Auburn/FastNoise2",
+  "stars": "verified live",
+  "license": "MIT",
+  "dept": "games",
+  "role": "noise generation (unnamed-5 equivalent)",
+  "caveat": "not named in reel"
+ },
+ {
+  "name": "Filament",
+  "repo": "google/filament",
+  "stars": "verified live",
+  "license": "Apache-2.0 (check file)",
+  "dept": "games/design",
+  "role": "PBR rendering (unnamed-5 equivalent)",
+  "caveat": "not named in reel"
+ },
+ {
+  "name": "ozz-animation",
+  "repo": "guillaumeblanc/ozz-animation",
+  "stars": "verified live",
+  "license": "MIT-style (NOASSERTION via API, check file)",
+  "dept": "games",
+  "role": "skeletal animation (unnamed-5 equivalent)",
+  "caveat": "not named in reel"
+ },
+ {
+  "name": "MaterialX",
+  "repo": "AcademySoftwareFoundation/MaterialX",
+  "stars": "verified live",
+  "license": "Apache-2.0 (check file)",
+  "dept": "design",
+  "role": "materials (unnamed-5 equivalent)",
+  "caveat": "not named in reel"
+ },
+ {
+  "name": "Open Generative AI",
+  "repo": "Anil-matcha/Open-Generative-AI",
+  "stars": "~41k (2026-12-31)",
+  "license": "MIT",
+  "dept": "video/design",
+  "role": "Higgsfield alternative, 600+ models studio",
+  "caveat": "cloud via paid Muapi key; local limited"
+ },
+ {
+  "name": "VoiceStudio",
+  "repo": "debpalash/VoiceStudio",
+  "stars": "~136k (2026-12-28)",
+  "license": "AGPL-3.0 app; default OmniVoice weights CC-BY-NC",
+  "dept": "voice",
+  "role": "ElevenLabs alternative local clone/design/dub",
+  "caveat": "weights non-commercial: check model licence before client work; Arabic quality unproven, owner ear gate"
+ },
+ {
+  "name": "AppFlowy",
+  "repo": "AppFlowy-IO/AppFlowy",
+  "stars": "verified live",
+  "license": "AGPL-3.0 (check file)",
+  "dept": "content/ops",
+  "role": "Notion alternative",
+  "caveat": "self-host ops"
+ },
+ {
+  "name": "OpenWhispr",
+  "repo": "OpenWhispr/openwhispr",
+  "stars": "~11k (2026-11-12)",
+  "license": "MIT",
+  "dept": "voice/content",
+  "role": "Wispr Flow dictation alternative",
+  "caveat": "Arabic dialect accuracy untested"
+ },
+ {
+  "name": "OpenProject",
+  "repo": "opf/openproject",
+  "stars": "verified live",
+  "license": "GPL-3.0 (check file)",
+  "dept": "ops",
+  "role": "Asana alternative project mgmt",
+  "caveat": "heavy self-host"
+ },
+ {
+  "name": "Cap",
+  "repo": "CapSoftware/Cap",
+  "stars": "verified live",
+  "license": "AGPL-3.0 (check file)",
+  "dept": "video/content",
+  "role": "Loom screen recording alternative",
+  "caveat": "check licence for commercial"
+ },
+ {
+  "name": "OpenSEO",
+  "repo": "every-app/open-seo",
+  "stars": "~27k (2026-11-12)",
+  "license": "MIT",
+  "dept": "analytics/ads",
+  "role": "Semrush alternative keywords/rank/backlinks",
+  "caveat": "needs paid DataForSEO key"
+ },
+ {
+  "name": "Chatwoot",
+  "repo": "chatwoot/chatwoot",
+  "stars": "verified live",
+  "license": "MIT core (NOASSERTION via API, check file)",
+  "dept": "publish/ops",
+  "role": "Intercom unified inbox",
+  "caveat": "self-host ops"
+ },
+ {
+  "name": "Three.js",
+  "repo": "mrdoob/three.js",
+  "stars": "verified live",
+  "license": "MIT",
+  "dept": "games/video",
+  "role": "Makkah/Madinah browser 3D stack",
+  "caveat": "owner games vendor three.module.js locally"
+ },
+ {
+  "name": "Godot",
+  "repo": "godotengine/godot",
+  "stars": "verified live",
+  "license": "MIT",
+  "dept": "games",
+  "role": "engine for Terrain3D/Voxel/77-skills",
+  "caveat": "new lane, not current browser games"
+ },
+ {
+  "name": "Bevy",
+  "repo": "bevyengine/bevy",
+  "stars": "verified live",
+  "license": "MIT/Apache-2.0 (check file)",
+  "dept": "games",
+  "role": "Rust engine, city-racer raea lane",
+  "caveat": "check file"
+ }
+]
